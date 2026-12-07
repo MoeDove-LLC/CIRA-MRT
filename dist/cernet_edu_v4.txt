@@ -1,6 +1,6 @@
 # Group: Education & Research Network (China)
 # Key: cernet_edu
-# Generated: 2026-12-03T03:13:00Z
+# Generated: 2026-12-07T14:22:12Z
 # Total ASNs: 3
 # ASN List: 4538, 23911, 7497
 # Details:
@@ -74,7 +74,6 @@
 116.13.0.0/16
 116.56.0.0/15
 116.213.96.0/19
-116.255.128.0/24
 117.78.64.0/18
 117.78.128.0/17
 118.196.0.0/16
