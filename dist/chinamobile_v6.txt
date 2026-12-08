@@ -1,6 +1,6 @@
 # Group: China Mobile (China)
 # Key: chinamobile
-# Generated: 2026-12-07T14:22:12Z
+# Generated: 2026-12-08T15:11:17Z
 # Total ASNs: 1
 # ASN List: 9808
 # Details:
@@ -194,3 +194,4 @@
 240a:42e0::/28
 240a:42f0::/29
 240a:42f8::/30
+240c:409f:4::/46
