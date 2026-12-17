@@ -1,6 +1,6 @@
 # Group: China Telecom (China)
 # Key: chinatelecom
-# Generated: 2026-12-15T23:59:39Z
+# Generated: 2026-12-17T10:40:45Z
 # Total ASNs: 1
 # ASN List: 4134
 # Details:
