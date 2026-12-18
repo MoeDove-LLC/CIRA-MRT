@@ -1,6 +1,6 @@
 # Group: China Unicom (Global)
 # Key: chinaunicom_global
-# Generated: 2026-12-17T10:40:45Z
+# Generated: 2026-12-18T10:20:54Z
 # Total ASNs: 3
 # ASN List: 4837, 9929, 10099
 # Details:
@@ -781,6 +781,7 @@
 2408:8a01::/36
 2408:8a02:b110::/44
 2408:8a02:b120::/44
+2408:8a03:ef00::/40
 2408:8a04:8000::/36
 2408:8a04:e000::/40
 2408:8a05:6000::/35
