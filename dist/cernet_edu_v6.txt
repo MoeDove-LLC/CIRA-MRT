@@ -1,6 +1,6 @@
 # Group: Education & Research Network (China)
 # Key: cernet_edu
-# Generated: 2026-12-27T11:01:26Z
+# Generated: 2026-12-30T11:27:08Z
 # Total ASNs: 3
 # ASN List: 4538, 23911, 7497
 # Details:
@@ -59,15 +59,7 @@
 240a:a4d8::/29
 240a:a4e0::/27
 240a:a500::/24
-240a:a600::/25
-240a:a680::/26
-240a:a6c0::/28
-240a:a6d0::/29
-240a:a6d8::/31
-240a:a6da::/32
-240a:a6dc::/30
-240a:a6e0::/27
-240a:a700::/24
+240a:a600::/23
 240a:a800::/31
 240a:a804::/30
 240a:a80a::/31
